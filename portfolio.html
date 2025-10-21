@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Abo Bakr - AI Engineer Portfolio</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1077/1077012.png" type="image/png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1f2937 0%, #374151 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .skill-bar { transition: width 1s ease-in-out; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-gray-800/90 backdrop-blur-sm z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-lime-400">Ahmed Abo Bakr</div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="text-gray-300 hover:text-lime-400 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-lime-400 transition-colors">About</a>
+                    <a href="#education" class="text-gray-300 hover:text-lime-400 transition-colors">Education</a>
+                    <a href="#skills" class="text-gray-300 hover:text-lime-400 transition-colors">Skills</a>
+                    <a href="#experience" class="text-gray-300 hover:text-lime-400 transition-colors">Experience</a>
+                    <a href="#services" class="text-gray-300 hover:text-lime-400 transition-colors">Services</a>
+                    <a href="#portfolio" class="text-gray-300 hover:text-lime-400 transition-colors">Projects</a>
+                    <a href="#achievements" class="text-gray-300 hover:text-lime-400 transition-colors">Achievements</a>
+                    <a href="#testimonials" class="text-gray-300 hover:text-lime-400 transition-colors">Testimonials</a>
+                    <a href="#contact" class="text-gray-300 hover:text-lime-400 transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 border-t border-gray-700">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 text-gray-300 hover:text-lime-400">Home</a>
+                <a href="#about" class="block py-2 text-gray-300 hover:text-lime-400">About</a>
+                <a href="#education" class="block py-2 text-gray-300 hover:text-lime-400">Education</a>
+                <a href="#skills" class="block py-2 text-gray-300 hover:text-lime-400">Skills</a>
+                <a href="#experience" class="block py-2 text-gray-300 hover:text-lime-400">Experience</a>
+                <a href="#services" class="block py-2 text-gray-300 hover:text-lime-400">Services</a>
+                <a href="#portfolio" class="block py-2 text-gray-300 hover:text-lime-400">Projects</a>
+                <a href="#achievements" class="block py-2 text-gray-300 hover:text-lime-400">Achievements</a>
+                <a href="#testimonials" class="block py-2 text-gray-300 hover:text-lime-400">Testimonials</a>
+                <a href="#contact" class="block py-2 text-gray-300 hover:text-lime-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center justify-center text-white">
+        <div class="text-center px-4">
+           <!-- Profile Picture -->
+            <div class="w-32 h-25 mx-auto mb-8 rounded-full overflow-hidden border-4 border-lime-400 shadow-lg">
+            <img src="pic.jpg" alt="Ahmed Abo Bakr" class="w-full h-full object-cover">
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 fade-in">Ahmed Abo Bakr</h1>
+            <p class="text-xl md:text-2xl mb-8 fade-in">Software Engineer & AI Specialist</p>
+            <p class="text-lg mb-12 max-w-2xl mx-auto fade-in">Eager to build a long-term career in software engineering, specializing in AI and embedded systems</p>
+            <div class="space-x-4 fade-in">
+                <a href="#portfolio" class="bg-lime-400 text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-lime-300 transition-colors">View My Work</a>
+                <a href="#contact" class="border-2 border-lime-400 text-lime-400 px-8 py-3 rounded-full font-semibold hover:bg-lime-400 hover:text-gray-900 transition-colors">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">About Me</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto fade-in">Passionate about developing AI systems that solve complex problems and enhance human capabilities</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="w-64 h-64 mx-auto bg-gradient-to-br from-purple-400 to-blue-500 rounded-full flex items-center justify-center text-8xl text-white">
+                        🚀
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-6">Hello! I'm Ahmed</h3>
+                    <p class="text-gray-300 mb-6">Currently pursuing my Bachelor's in Computer Science at El Minia University, I'm passionate about software engineering with a focus on AI and embedded systems. I lead a team of 10 members working on innovative projects that combine AI with real-world applications.</p>
+                    <p class="text-gray-300 mb-6">As an Assistant Instructor at Mahatech Academy and ICCP Mentor, I enjoy teaching Python, AI concepts, and guiding students in competitive programming. I'm also the Vice President of GDG Minya and currently training as a back-end developer at Solvytix.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold">Python</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm font-semibold">C++</span>
+                        <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold">C#</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm font-semibold">JavaScript</span>
+                        <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold">AI & ML</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Education & Certificates</h2>
+                <p class="text-xl text-gray-300 fade-in">My academic journey and professional certifications</p>
+            </div>
+            
+            <!-- Education -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-lime-400 mb-8 text-center fade-in">Education</h3>
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 bg-lime-400 rounded-full flex items-center justify-center text-3xl text-gray-900 mr-6">
+                            🎓
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-semibold text-lime-400">Bachelor's in Computer Science</h4>
+                            <p class="text-gray-300 text-lg">El Minia University</p>
+                            <p class="text-gray-400">2024 - Present (Expected 2028)</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">Specializing in Artificial Intelligence and Software Engineering. Maintaining excellent academic performance while actively participating in research projects and competitive programming.</p>
+                </div>
+            </div>
+
+            <!-- Certificates -->
+            <div>
+                <h3 class="text-3xl font-bold text-lime-400 mb-8 text-center fade-in">Professional Certificates</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Certificate 1 -->
+                    <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 card-hover fade-in">
+                        <div class="text-4xl mb-4 text-center">🤖</div>
+                        <h4 class="text-xl font-semibold text-lime-400 mb-2">Deep Learning</h4>
+                        <p class="text-gray-400 mb-2">NVIDIA - 2025</p>
+                        <p class="text-gray-300 text-sm mb-4">Advanced neural networks, deep learning architectures, and GPU-accelerated computing.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="bg-gray-600 text-lime-400 px-3 py-1 rounded-full text-xs font-semibold">In Progress</span>
+                            <a href="https://drive.google.com/file/d/18mEVDDIGqBC3k7Uz-ptAABHoT9sG1Yz0/view?usp=drive_link" target="_blank" class="text-lime-400 hover:text-lime-300 text-sm font-semibold">View Progress →</a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 card-hover fade-in">
+                        <div class="text-4xl mb-4 text-center">🧠</div>
+                        <h4 class="text-xl font-semibold text-lime-400 mb-2">Machine Learning</h4>
+                        <p class="text-gray-400 mb-2">NTI - 2025</p>
+                        <p class="text-gray-300 text-sm mb-4">Comprehensive machine learning algorithms, model optimization, and practical applications.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="bg-gray-600 text-lime-400 px-3 py-1 rounded-full text-xs font-semibold">In Progress</span>
+                            <a href="https://courses.nvidia.com/certificates/your-certificate-link" target="_blank" class="text-lime-400 hover:text-lime-300 text-sm font-semibold">View Progress →</a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 card-hover fade-in">
+                        <div class="text-4xl mb-4 text-center">👁️</div>
+                        <h4 class="text-xl font-semibold text-lime-400 mb-2">Computer Vision</h4>
+                        <p class="text-gray-400 mb-2">Mahatech Academy - 2022</p>
+                        <p class="text-gray-300 text-sm mb-4">Image processing, object detection, and computer vision applications using OpenCV.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-xs font-semibold">Completed</span>
+                            <a href="https://drive.google.com/file/d/1EcwhElIHuJt_K58lIIEP6H-K8w4aVcuY/view?usp=sharing" target="_blank" class="text-lime-400 hover:text-lime-300 text-sm font-semibold">View Progress →</a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 card-hover fade-in">
+                        <div class="text-4xl mb-4 text-center">🧠</div>
+                        <h4 class="text-xl font-semibold text-lime-400 mb-2">Machine Learning</h4>
+                        <p class="text-gray-400 mb-2">Mahatech Academy - 2021</p>
+                        <p class="text-gray-300 text-sm mb-4">Supervised learning, unsupervised learning, and machine learning best practices.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-xs font-semibold">Completed</span>
+                            <a href="https://courses.nvidia.com/certificates/your-certificate-link" target="_blank" class="text-lime-400 hover:text-lime-300 text-sm font-semibold">View Progress →</a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 5 -->
+                    <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 card-hover fade-in">
+                        <div class="text-4xl mb-4 text-center">⚡</div>
+                        <h4 class="text-xl font-semibold text-lime-400 mb-2">Embedded Systems</h4>
+                        <p class="text-gray-400 mb-2">Mahatech Academy - 2020</p>
+                        <p class="text-gray-300 text-sm mb-4">Microcontroller programming, IoT development, and embedded system design.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-xs font-semibold">Completed</span>
+                            <a href="https://drive.google.com/file/d/1MeuI1NTtWEmAXwBGDz11eWAF6j92A1kN/view?usp=sharing" target="_blank" class="text-lime-400 hover:text-lime-300 text-sm font-semibold">View Progress →</a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 6 -->
+                    <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 card-hover fade-in">
+                        <div class="text-4xl mb-4 text-center">🐍</div>
+                        <h4 class="text-xl font-semibold text-lime-400 mb-2">Python Programming</h4>
+                        <p class="text-gray-400 mb-2">Mahatech Academy - 2019</p>
+                        <p class="text-gray-300 text-sm mb-4">Python fundamentals, data structures, and programming best practices.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-xs font-semibold">Completed</span>
+                            <a href="https://drive.google.com/file/d/1qtOcz8Ekhk7D3WfwEA5UqhDCa5qUYQAq/view?usp=sharing" target="_blank" class="text-lime-400 hover:text-lime-300 text-sm font-semibold">View Progress →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Skills & Expertise</h2>
+                <p class="text-xl text-gray-300 fade-in">Technologies and tools I work with</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-6">Programming Languages</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Python</span>
+                                <span class="text-lime-400">95%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">C++</span>
+                                <span class="text-lime-400">90%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">C# & ASP.Net</span>
+                                <span class="text-lime-400">85%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">JavaScript</span>
+                                <span class="text-lime-400">80%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">HTML & CSS</span>
+                                <span class="text-lime-400">85%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-6">AI & Data Science</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Machine Learning</span>
+                                <span class="text-lime-400">92%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Deep Learning</span>
+                                <span class="text-lime-400">88%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Computer Vision</span>
+                                <span class="text-lime-400">85%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Data Analysis</span>
+                                <span class="text-lime-400">90%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Embedded Systems</span>
+                                <span class="text-lime-400">88%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-6">Tools & Frameworks</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">TensorFlow & PyTorch</span>
+                                <span class="text-lime-400">90%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">OpenCV</span>
+                                <span class="text-lime-400">85%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Pandas & NumPy</span>
+                                <span class="text-lime-400">88%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Streamlit</span>
+                                <span class="text-lime-400">82%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="82%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Git & GitHub</span>
+                                <span class="text-lime-400">85%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-2">
+                                <div class="skill-bar bg-lime-400 h-2 rounded-full" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills Section -->
+            <div class="mt-16 fade-in">
+                <h3 class="text-3xl font-bold text-lime-400 mb-8 text-center">Soft Skills & Leadership</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gray-900 border border-gray-700 p-6 rounded-xl text-center">
+                        <div class="text-4xl mb-4">🚀</div>
+                        <h4 class="font-semibold text-lime-400 mb-2">Leadership</h4>
+                        <p class="text-gray-300 text-sm">Team Leader of 10+ members, Vice President at GDG Minya</p>
+                    </div>
+                    <div class="bg-gray-900 border border-gray-700 p-6 rounded-xl text-center">
+                        <div class="text-4xl mb-4">💬</div>
+                        <h4 class="font-semibold text-lime-400 mb-2">Communication</h4>
+                        <p class="text-gray-300 text-sm">Teaching at Mahatech Academy, mentoring ICCP teams</p>
+                    </div>
+                    <div class="bg-gray-900 border border-gray-700 p-6 rounded-xl text-center">
+                        <div class="text-4xl mb-4">⚡</div>
+                        <h4 class="font-semibold text-lime-400 mb-2">Fast Learner</h4>
+                        <p class="text-gray-300 text-sm">Quickly adapting to new technologies and frameworks</p>
+                    </div>
+                    <div class="bg-gray-900 border border-gray-700 p-6 rounded-xl text-center">
+                        <div class="text-4xl mb-4">🎯</div>
+                        <h4 class="font-semibold text-lime-400 mb-2">Strategic Planning</h4>
+                        <p class="text-gray-300 text-sm">Analytical thinking and organizational skills</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Work Experience</h2>
+                <p class="text-xl text-gray-300 fade-in">My professional journey and leadership roles</p>
+            </div>
+            <div class="space-y-8">
+                <!-- Experience 1 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-lime-400">Back-End Developer Trainee</h3>
+                            <p class="text-xl text-gray-300">Solvytix</p>
+                        </div>
+                        <div class="text-gray-400 mt-2 md:mt-0">
+                            <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold">Current</span>
+                            <span class="ml-2">2024 - Present</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">Intensive training program focusing on backend development, API design, and database management. Working on real-world projects using modern technologies and best practices.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">C#</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">ASP.NET</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">SQL Server</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">API Development</span>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-lime-400">Assistant Instructor</h3>
+                            <p class="text-xl text-gray-300">Mahatech Academy</p>
+                        </div>
+                        <div class="text-gray-400 mt-2 md:mt-0">2023 - Present</div>
+                    </div>
+                    <p class="text-gray-300 mb-4">Teaching Python programming and AI concepts to students. Developing curriculum, conducting workshops, and mentoring students in their programming journey.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Python</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">AI Education</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Curriculum Development</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Mentoring</span>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-lime-400">Vice President</h3>
+                            <p class="text-xl text-gray-300">Google Developer Groups (GDG) Minya</p>
+                        </div>
+                        <div class="text-gray-400 mt-2 md:mt-0">
+                            <span class="bg-lime-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold">Current</span>
+                            <span class="ml-2">2025 - Present</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">Leading community initiatives, organizing tech events, and fostering developer growth in the region. Managing a team and coordinating with Google Developer Relations.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Leadership</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Event Management</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Community Building</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Public Speaking</span>
+                    </div>
+                </div>
+
+                <!-- Experience 4 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-lime-400">ICCP Mentor & Team Leader</h3>
+                            <p class="text-xl text-gray-300">Competitive Programming Team</p>
+                        </div>
+                        <div class="text-gray-400 mt-2 md:mt-0">2024 - Present</div>
+                    </div>
+                    <p class="text-gray-300 mb-4">Leading a team of 10+ members in competitive programming. Training students in algorithms, data structures, and problem-solving for ICCP competitions.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">C++</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Algorithms</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Team Leadership</span>
+                        <span class="bg-gray-700 text-lime-400 px-3 py-1 rounded-full text-sm">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Services I Offer</h2>
+                <p class="text-xl text-gray-300 fade-in">Comprehensive solutions for your technology needs</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🤖</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">AI & Machine Learning Solutions</h3>
+                    <p class="text-gray-300 mb-6">Custom AI models, computer vision systems, and machine learning applications tailored to your business needs.</p>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-6">
+                        <li>• Custom ML Model Development</li>
+                        <li>• Computer Vision Applications</li>
+                        <li>• Data Analysis & Insights</li>
+                        <li>• AI System Integration</li>
+                    </ul>
+                    <button class="bg-lime-400 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors">Learn More</button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">💻</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Software Development</h3>
+                    <p class="text-gray-300 mb-6">Full-stack web applications, desktop software, and backend systems using modern technologies.</p>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-6">
+                        <li>• Web Application Development</li>
+                        <li>• Backend API Development</li>
+                        <li>• Desktop Applications</li>
+                        <li>• Database Design & Management</li>
+                    </ul>
+                    <button class="bg-lime-400 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors">Learn More</button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">⚡</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Embedded Systems</h3>
+                    <p class="text-gray-300 mb-6">IoT solutions, smart home systems, and embedded device programming for automation projects.</p>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-6">
+                        <li>• IoT Device Development</li>
+                        <li>• Smart Home Automation</li>
+                        <li>• Sensor Integration</li>
+                        <li>• Microcontroller Programming</li>
+                    </ul>
+                    <button class="bg-lime-400 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors">Learn More</button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🎓</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Training & Mentoring</h3>
+                    <p class="text-gray-300 mb-6">Programming education, AI workshops, and competitive programming training for individuals and teams.</p>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-6">
+                        <li>• Python Programming Courses</li>
+                        <li>• AI & ML Workshops</li>
+                        <li>• ICCP Competition Training</li>
+                        <li>• One-on-One Mentoring</li>
+                    </ul>
+                    <button class="bg-lime-400 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors">Learn More</button>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">📊</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Data Analysis & Visualization</h3>
+                    <p class="text-gray-300 mb-6">Transform your data into actionable insights with advanced analytics and interactive visualizations.</p>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-6">
+                        <li>• Data Processing & Cleaning</li>
+                        <li>• Statistical Analysis</li>
+                        <li>• Interactive Dashboards</li>
+                        <li>• Business Intelligence Reports</li>
+                    </ul>
+                    <button class="bg-lime-400 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors">Learn More</button>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🔧</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Technical Consulting</h3>
+                    <p class="text-gray-300 mb-6">Strategic technology advice, system architecture design, and project planning for your tech initiatives.</p>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-6">
+                        <li>• Technology Strategy Planning</li>
+                        <li>• System Architecture Design</li>
+                        <li>• Code Review & Optimization</li>
+                        <li>• Project Management</li>
+                    </ul>
+                    <button class="bg-lime-400 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-lime-300 transition-colors">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Featured Projects</h2>
+                <p class="text-xl text-gray-300 fade-in">A selection of projects I'm proud to have worked on</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: Brain Tumor Detection -->
+                <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden card-hover fade-in border border-gray-700">
+                <div class="h-48 bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-6xl text-gray-900">
+                    🧠
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-lime-400 mb-2">Brain Tumor Detection</h3>
+                    <p class="text-gray-300 mb-4">
+                    Developed a deep learning model (MobileNetV2) fine-tuned for MRI brain tumor classification 
+                    achieving <span class="text-lime-400 font-semibold">95% accuracy</span>.  
+                    Deployed as a user-friendly Streamlit app for real-time predictions.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">Python</span>
+                    <span class="bg-gray-700 text-lime-400 px-2 py-1 rounded text-xs font-semibold">MobileNetV2</span>
+                    <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">Streamlit</span>
+                    <span class="bg-gray-700 text-lime-400 px-2 py-1 rounded text-xs font-semibold">Deep Learning</span>
+                    </div>
+                    <a href="https://lnkd.in/d-Wyd8kG" target="_blank" class="text-lime-400 font-semibold hover:text-lime-300">GitHub →</a>
+                    <a href="https://lnkd.in/dhk3fj89" target="_blank" class="text-lime-400 font-semibold hover:text-lime-300 ml-4">Live App →</a>
+                    <a href="https://lnkd.in/dhk3fj89" target="_blank" class="text-lime-400 font-semibold hover:text-lime-300 ml-4">Notebook →</a>
+                </div>
+                </div>
+
+
+
+                <!-- Project 2 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden card-hover fade-in border border-gray-700">
+                    <div class="h-48 bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-6xl text-gray-900">
+                        📹
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-lime-400 mb-2">Automatic Tracking Cameras</h3>
+                        <p class="text-gray-300 mb-4">Built camera systems that automatically track movement using embedded systems and AI technology.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">OpenCV</span>
+                            <span class="bg-gray-700 text-lime-400 px-2 py-1 rounded text-xs font-semibold">Embedded</span>
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">AI Vision</span>
+                        </div>
+                        <button class="text-lime-400 hover:text-lime-300 font-semibold">View Project →</button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden card-hover fade-in border border-gray-700">
+                    <div class="h-48 bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-6xl text-gray-900">
+                        🏠
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-lime-400 mb-2">Smart Home System</h3>
+                        <p class="text-gray-300 mb-4">Designed and implemented IoT-based automation for energy-efficient smart homes.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">IoT</span>
+                            <span class="bg-gray-700 text-lime-400 px-2 py-1 rounded text-xs font-semibold">Arduino</span>
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">Automation</span>
+                        </div>
+                        <button class="text-lime-400 hover:text-lime-300 font-semibold">View Project →</button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden card-hover fade-in border border-gray-700">
+                    <div class="h-48 bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-6xl text-gray-900">
+                        🩺
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-lime-400 mb-2">AI for Breast Cancer Detection</h3>
+                        <p class="text-gray-300 mb-4">Developed an AI system to assist doctors in identifying breast cancer from medical scans.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">Deep Learning</span>
+                            <span class="bg-gray-700 text-lime-400 px-2 py-1 rounded text-xs font-semibold">Medical AI</span>
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">CNN</span>
+                        </div>
+                        <button class="text-lime-400 hover:text-lime-300 font-semibold">View Project →</button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg overflow-hidden card-hover fade-in border border-gray-700">
+                    <div class="h-48 bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-6xl text-gray-900">
+                        🤖
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-lime-400 mb-2">Smart Factory Hand</h3>
+                        <p class="text-gray-300 mb-4">Created a robotic hand that sorts goods based on colors using AI vision and embedded systems.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">AI Vision</span>
+                            <span class="bg-gray-700 text-lime-400 px-2 py-1 rounded text-xs font-semibold">Robotics</span>
+                            <span class="bg-lime-400 text-gray-900 px-2 py-1 rounded text-xs font-semibold">Embedded</span>
+                        </div>
+                        <button class="text-lime-400 hover:text-lime-300 font-semibold">View Project →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Achievements & Recognition</h2>
+                <p class="text-xl text-gray-300 fade-in">Milestones and accomplishments in my journey</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Achievement 1 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🏆</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">ICCP Regional Finalist</h3>
+                    <p class="text-gray-300 mb-4">Qualified for ICCP regional finals representing our university in competitive programming.</p>
+                    <span class="bg-lime-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">2023</span>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">👥</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Team Leadership Excellence</h3>
+                    <p class="text-gray-300 mb-4">Successfully led a team of 10+ members in multiple AI and embedded systems projects.</p>
+                    <span class="bg-lime-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">2022-2024</span>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🎯</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">95% AI Model Accuracy</h3>
+                    <p class="text-gray-300 mb-4">Achieved 95% accuracy in brain tumor detection using fine-tuned MobileNetV2 model.</p>
+                    <span class="bg-lime-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">2024</span>
+                </div>
+
+                <!-- Achievement 4 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🌟</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">GDG Vice President</h3>
+                    <p class="text-gray-300 mb-4">Elected as Vice President of Google Developer Groups Minya, leading community initiatives.</p>
+                    <span class="bg-lime-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">2025</span>
+                </div>
+
+                <!-- Achievement 5 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">📚</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Teaching Excellence</h3>
+                    <p class="text-gray-300 mb-4">Successfully trained 50+ students in Python programming and AI concepts at Mahatech Academy.</p>
+                    <span class="bg-lime-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">2023-2024</span>
+                </div>
+
+                <!-- Achievement 6 -->
+                <div class="bg-gray-900 rounded-xl p-8 border border-gray-700 card-hover fade-in text-center">
+                    <div class="text-5xl mb-6">🚀</div>
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-4">Innovation in Healthcare AI</h3>
+                    <p class="text-gray-300 mb-4">Developed AI systems for medical diagnosis, contributing to healthcare technology advancement.</p>
+                    <span class="bg-lime-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">What People Say</h2>
+                <p class="text-xl text-gray-300 fade-in">Testimonials from colleagues, students, and collaborators</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-2xl text-gray-900 mr-4">
+                            👨‍🏫
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-lime-400">Dr. Mohamed Hassan</h4>
+                            <p class="text-gray-400 text-sm">Computer Science Professor</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Ahmed demonstrates exceptional leadership skills and technical expertise. His ability to mentor students while managing complex AI projects is truly remarkable."</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-2xl text-gray-900 mr-4">
+                            👩‍💼
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-lime-400">Sarah Ahmed</h4>
+                            <p class="text-gray-400 text-sm">Mahatech Academy Director</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Ahmed's teaching methodology is outstanding. He makes complex AI concepts accessible to students and has significantly improved our course completion rates."</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-2xl text-gray-900 mr-4">
+                            👨‍💻
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-lime-400">Omar Khaled</h4>
+                            <p class="text-gray-400 text-sm">Team Member</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Working under Ahmed's leadership has been an incredible learning experience. His vision for AI applications and project management skills are inspiring."</p>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-2xl text-gray-900 mr-4">
+                            👩‍🎓
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-lime-400">Fatima Ali</h4>
+                            <p class="text-gray-400 text-sm">Former Student</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Ahmed's mentoring helped me transition from beginner to confident programmer. His patience and expertise made all the difference in my learning journey."</p>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-2xl text-gray-900 mr-4">
+                            👨‍🔬
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-lime-400">Dr. Amr Mostafa</h4>
+                            <p class="text-gray-400 text-sm">Research Collaborator</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Ahmed's innovative approach to medical AI applications shows great promise. His brain tumor detection system demonstrates both technical skill and practical impact."</p>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-2xl text-gray-900 mr-4">
+                            👨‍💼
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-lime-400">Mahmoud Youssef</h4>
+                            <p class="text-gray-400 text-sm">GDG Community Member</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">"Ahmed's leadership at GDG Minya has transformed our community. His events and workshops have significantly increased developer engagement in our region."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-lime-400 mb-4 fade-in">Get In Touch</h2>
+                <p class="text-xl text-gray-300 fade-in">Let's discuss your next project</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold text-lime-400 mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-gray-900 text-xl">
+                                📧
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lime-400">Email</p>
+                                <p class="text-gray-300">ahmedabobakr8886@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-gray-900 text-xl">
+                                📱
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lime-400">Phone</p>
+                                <p class="text-gray-300">01097171488</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-lime-400 rounded-full flex items-center justify-center text-gray-900 text-xl">
+                                📍
+                            </div>
+                            <div>
+                                <p class="font-semibold text-lime-400">Location</p>
+                                <p class="text-gray-300">41 El Salam Street, Hadyek Helwan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="text-lg font-semibold text-lime-400 mb-4">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <button class="w-10 h-10 bg-lime-400 text-gray-900 rounded-full hover:bg-lime-300 transition-colors">📘</button>
+                            <button class="w-10 h-10 bg-lime-400 text-gray-900 rounded-full hover:bg-lime-300 transition-colors">🐦</button>
+                            <button class="w-10 h-10 bg-lime-400 text-gray-900 rounded-full hover:bg-lime-300 transition-colors">💼</button>
+                            <button class="w-10 h-10 bg-lime-400 text-gray-900 rounded-full hover:bg-lime-300 transition-colors">🐙</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <form class="bg-gray-700 p-8 rounded-xl shadow-lg border border-gray-600">
+                        <div class="mb-6">
+                            <label class="block text-lime-400 text-sm font-semibold mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-800 border border-gray-600 text-gray-300 rounded-lg focus:outline-none focus:border-lime-400" placeholder="Your Name">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-lime-400 text-sm font-semibold mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-600 text-gray-300 rounded-lg focus:outline-none focus:border-lime-400" placeholder="your@email.com">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-lime-400 text-sm font-semibold mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-600 text-gray-300 rounded-lg focus:outline-none focus:border-lime-400" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-lime-400 text-gray-900 py-3 rounded-lg font-semibold hover:bg-lime-300 transition-colors">Send Message</button>
+                        <p class="text-sm text-gray-400 mt-2 text-center">Demo form - messages won't be sent</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 border-t border-gray-700">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-300">&copy; 2024 <span class="text-lime-400">Ahmed Abo Bakr</span>. All rights reserved.</p>
+            <p class="text-gray-400 mt-2">Built with passion and lots of coffee ☕</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Animate skill bars when they come into view
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-bar');
+                    skillBars.forEach(bar => {
+                        const width = bar.getAttribute('data-width');
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 200);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const skillsSection = document.getElementById('skills');
+        if (skillsSection) {
+            skillObserver.observe(skillsSection);
+        }
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! This is a demo form, so your message wasn\'t actually sent.');
+        });
+
+        // Project buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('View Project')) {
+                button.addEventListener('click', () => {
+                    alert('This would normally open the project details or live demo!');
+                });
+            }
+        });
+
+        // Social media buttons
+        document.querySelectorAll('footer button, .flex button').forEach(button => {
+            if (button.textContent.match(/[📘🐦💼🐙]/)) {
+                button.addEventListener('click', () => {
+                    alert('This would normally open the social media profile!');
+                });
+            }
+        });
+
+        // Service buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Learn More')) {
+                button.addEventListener('click', () => {
+                    alert('This would normally show detailed service information and pricing!');
+                });
+            }
+        });
+
+        // Certificate buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('View Certificate') || button.textContent.includes('View Progress')) {
+                button.addEventListener('click', () => {
+                    alert('This would normally open the certificate or show progress details!');
+                });
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97c6206ca474536f',t:'MTc1NzQxNTA0Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
